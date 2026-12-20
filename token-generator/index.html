@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token随机密钥生成器_免费生成强密码不用注册 | 科技共享工具箱</title>
+<meta name="description" content="免费在线 Token 随机密钥生成器，长度和字符集自己选，大小写字母、数字、符号可选，用加密级随机数本地生成，不用注册，不上传。">
+<link rel="canonical" href="https://99688988.xyz/token-generator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Token随机密钥生成器 | 科技共享工具箱">
+<meta property="og:description" content="免费生成随机密钥和强密码，本地生成不上传。">
+<meta property="og:url" content="https://99688988.xyz/token-generator/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Token随机密钥生成器","url":"https://99688988.xyz/token-generator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"inLanguage":"zh-CN"}
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../">科技共享工具箱</a>
+  <nav class="main">
+    <a href="../">首页</a>
+    <a href="../base64-string-converter/">Base64编码解码</a>
+    <a href="../uuid-generator/">UUID生成</a>
+    <a class="on" href="../token-generator/">Token生成</a>
+    <a href="../hash-text/">哈希计算</a>
+    <a href="../url-encoder/">URL编码</a>
+    <a href="https://ip-go.com">IP检测</a>
+    <a href="https://kjgx.168668520.xyz">导航站</a>
+  </nav>
+</header>
+<main>
+  <h1>Token 随机密钥生成器</h1>
+  <p class="sub">免费生成随机 Token 和强密码，长度和字符自己选。手机电脑都能用，不用注册，用浏览器加密级随机数在本地生成，不会上传。</p>
+  <ul class="badges"><li>✓ 永久免费</li><li>✓ 不用注册</li><li>✓ 长度可调</li><li>✓ 本地生成不上传</li><li>✓ 手机电脑都能用</li></ul>
+
+  <div class="card">
+    <h2>生成随机 Token</h2>
+    <div class="opts">
+      <label>长度 <input type="number" id="tokenLen" value="32" min="4" max="256"></label>
+      <label><input type="checkbox" id="setLower" checked> 小写字母</label>
+      <label><input type="checkbox" id="setUpper" checked> 大写字母</label>
+      <label><input type="checkbox" id="setDigits" checked> 数字</label>
+      <label><input type="checkbox" id="setSymbols"> 符号</label>
+    </div>
+    <textarea id="tokenOut" class="mono" readonly placeholder="生成的 Token 会出现在这里"></textarea>
+    <div class="row">
+      <button id="tokenCopy">复制结果</button>
+      <button class="ghost" id="tokenRegen">重新生成</button>
+      <span class="count" id="tokenInfo"></span>
+    </div>
+    <div class="err" id="tokenErr"></div>
+  </div>
+
+  <section class="block">
+    <h2>怎么用？三步就好</h2>
+    <p>1. 打开页面已经生成好一个 32 位 Token，点「复制结果」就能用。<br>
+    2. 按需要改长度，勾选要包含的字符种类，改完自动重新生成。<br>
+    3. 用作密码建议 16 位以上并勾上符号；用作配置密钥按对方要求选长度和字符。</p>
+    <div class="warn"><b>生成完请自己保存好。</b>本站不记录你生成的 Token，关掉页面就找不回来了。重要密钥建议存进密码管理器，不要截图发给别人。</div>
+  </section>
+
+  <section class="block">
+    <h2>Token 和密码有什么讲究？</h2>
+    <p>Token 是给程序和配置用的随机字符串，常见于接口密钥、订阅地址的防猜后缀、面板登录口令等场合。它的安全性主要看两点：够不够长、够不够随机。长度每多一位，猜测难度成倍增加，32 位字母数字组合已经远超暴力破解的现实能力。随机性方面，本工具用浏览器提供的加密级随机数生成，不是普通随机函数，不会被预测。</p>
+    <h3>符号要不要勾？</h3>
+    <p>用作账号密码，勾上符号更强；放进网址或配置文件里，符号可能引起转义麻烦，这时只用大小写字母加数字更稳妥。按使用场合选，不要一股脑全勾。</p>
+    <h3>生成结果会被上传吗？</h3>
+    <p>不会。生成全程在你的浏览器本地完成，服务器看不到结果，这也是随机密钥工具最基本的要求。</p>
+  </section>
+
+  <section class="block">
+    <h2>常见问题</h2>
+    <h3>长度选多少合适？</h3>
+    <p>普通密码 16 位起步，重要账号 20 位以上；配置密钥和 Token 常用 32 位。对方有明确要求时按要求来。</p>
+    <h3>为什么改了选项结果就变了？</h3>
+    <p>改长度或字符集会自动重新生成一个新的，免得你复制到旧的。复制前看一眼长度对不对。</p>
+    <h3>生成的 Token 会不会和别人重复？</h3>
+    <p>长度足够时概率极低。32 位随机字符串的组合数量巨大，正常使用撞不上。</p>
+    <h3>手机上能用吗？</h3>
+    <p>能，生成和复制都一样。</p>
+  </section>
+
+  <section class="block">
+    <h2>相关工具</h2>
+    <div class="tools">
+      <a href="../base64-string-converter/">Base64编码解码<small>文字和 Base64 互转</small></a>
+      <a href="../uuid-generator/">UUID生成<small>一键生成随机 UUID</small></a>
+      <a href="../hash-text/">哈希计算<small>SHA-256 等在线计算</small></a>
+      <a href="../url-encoder/">URL编码解码<small>网址参数转换</small></a>
+      <a href="https://ip-go.com">IP纯净度检测<small>查位置、住宅还是机房</small></a>
+      <a href="https://kjgx.168668520.xyz">科技共享导航<small>免费工具汇总</small></a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  科技共享工具箱 · 免费在线工具，手机电脑都能用<br>
+  <a href="https://www.youtube.com/@kejigongxiang">YouTube 科技共享</a>·
+  <a href="https://kjgx.168668520.xyz">导航站</a>·
+  <a href="https://ip-go.com">IP检测</a>
+</footer>
+<script src="../assets/tools.js"></script>
+</body>
+</html>
+</atem:parameter>
+</atem:invoke>
+</atem:function_calls>

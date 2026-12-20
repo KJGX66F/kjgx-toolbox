@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哈希值在线计算_SHA-256/SHA-512免费不用注册 | 科技共享工具箱</title>
+<meta name="description" content="免费在线哈希计算工具，输入文字立刻算出 SHA-1、SHA-256、SHA-384、SHA-512 哈希值，支持中文，不用注册，本地计算不上传，手机电脑都能用。">
+<link rel="canonical" href="https://99688988.xyz/hash-text/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="哈希值在线计算 | 科技共享工具箱">
+<meta property="og:description" content="SHA-1 / SHA-256 / SHA-384 / SHA-512 一次算齐，本地计算不上传。">
+<meta property="og:url" content="https://99688988.xyz/hash-text/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"哈希值在线计算","url":"https://99688988.xyz/hash-text/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"inLanguage":"zh-CN"}
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../">科技共享工具箱</a>
+  <nav class="main">
+    <a href="../">首页</a>
+    <a href="../base64-string-converter/">Base64编码解码</a>
+    <a href="../uuid-generator/">UUID生成</a>
+    <a href="../token-generator/">Token生成</a>
+    <a class="on" href="../hash-text/">哈希计算</a>
+    <a href="../url-encoder/">URL编码</a>
+    <a href="https://ip-go.com">IP检测</a>
+    <a href="https://kjgx.168668520.xyz">导航站</a>
+  </nav>
+</header>
+<main>
+  <h1>哈希值在线计算</h1>
+  <p class="sub">免费计算文字的 SHA-1、SHA-256、SHA-384、SHA-512 哈希值，输入即算，支持中文。手机电脑都能用，不用注册，全部在浏览器本地计算，不会上传。</p>
+  <ul class="badges"><li>✓ 永久免费</li><li>✓ 不用注册</li><li>✓ 支持中文</li><li>✓ 本地计算不上传</li><li>✓ 手机电脑都能用</li></ul>
+
+  <div class="card">
+    <h2>输入文字，四种哈希一次算齐</h2>
+    <textarea id="hashIn" placeholder="把要计算哈希的文字粘贴到这里，中文也可以"></textarea>
+    <div class="hashrow"><b>SHA-1</b><input type="text" id="hash-SHA-1" class="mono" readonly placeholder="结果会出现在这里"><button data-copy-hash="SHA-1">复制</button></div>
+    <div class="hashrow"><b>SHA-256</b><input type="text" id="hash-SHA-256" class="mono" readonly placeholder="结果会出现在这里"><button data-copy-hash="SHA-256">复制</button></div>
+    <div class="hashrow"><b>SHA-384</b><input type="text" id="hash-SHA-384" class="mono" readonly placeholder="结果会出现在这里"><button data-copy-hash="SHA-384">复制</button></div>
+    <div class="hashrow"><b>SHA-512</b><input type="text" id="hash-SHA-512" class="mono" readonly placeholder="结果会出现在这里"><button data-copy-hash="SHA-512">复制</button></div>
+    <div class="row">
+      <button class="ghost" id="hashClear">清空</button>
+      <span class="count" id="hashCount"></span>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>怎么用？三步就好</h2>
+    <p>1. 在框里输入或粘贴文字，四种哈希立刻算好，不用点按钮。<br>
+    2. 需要哪一种，点它右边的「复制」。<br>
+    3. 改动输入，结果会跟着实时更新；算完点「清空」。</p>
+    <div class="warn"><b>哈希是单向的，算得出、解不回。</b>它适合核对内容有没有被改过，不适合藏密码。网上所谓「哈希解密」是拿常见密码库去撞，强密码撞不出来。</div>
+  </section>
+
+  <section class="block">
+    <h2>哈希值是干什么的？</h2>
+    <p>哈希是把任意长的内容压成一串固定长度的指纹：内容只要改动一个字，指纹就完全不同；内容相同，指纹永远相同。所以它常用来核对下载文件有没有损坏、验证数据有没有被篡改、给内容做唯一标记。SHA-256 是目前最常用的，SHA-512 更长更保守，SHA-1 已经不推荐用在安全场合，只适合兼容老系统时核对。</p>
+    <h3>为什么这里没有 MD5？</h3>
+    <p>浏览器内置的加密接口不支持 MD5，硬凑一个实现容易算错、误导人，所以这里只提供能保证正确的四种 SHA。需要 MD5 时请用本地软件计算，并注意 MD5 早已不适合安全用途。</p>
+    <h3>中文计算结果准吗？</h3>
+    <p>准。本工具先把文字按 UTF-8 转成字节再计算，这是绝大多数软件的默认方式，同一段中文在别处按 UTF-8 算出的结果会和这里一致。</p>
+  </section>
+
+  <section class="block">
+    <h2>常见问题</h2>
+    <h3>输入末尾多一个空格，结果为什么全变了？</h3>
+    <p>空格也是内容的一部分，哈希对任何改动都敏感。核对时确保两边内容一模一样，包括空格和换行。</p>
+    <h3>能算文件的哈希吗？</h3>
+    <p>这个页面只算文字。文件哈希需要读取整个文件，后面会单独考虑，不要把文件内容粘贴进来。</p>
+    <h3>输入内容会被上传吗？</h3>
+    <p>不会，计算在你的浏览器本地完成，关掉页面就没了。</p>
+    <h3>手机上能用吗？</h3>
+    <p>能，输入和复制都一样。</p>
+  </section>
+
+  <section class="block">
+    <h2>相关工具</h2>
+    <div class="tools">
+      <a href="../base64-string-converter/">Base64编码解码<small>文字和 Base64 互转</small></a>
+      <a href="../uuid-generator/">UUID生成<small>一键生成随机 UUID</small></a>
+      <a href="../token-generator/">Token生成<small>生成随机密钥字符串</small></a>
+      <a href="../url-encoder/">URL编码解码<small>网址参数转换</small></a>
+      <a href="https://ip-go.com">IP纯净度检测<small>查位置、住宅还是机房</small></a>
+      <a href="https://kjgx.168668520.xyz">科技共享导航<small>免费工具汇总</small></a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  科技共享工具箱 · 免费在线工具，手机电脑都能用<br>
+  <a href="https://www.youtube.com/@kejigongxiang">YouTube 科技共享</a>·
+  <a href="https://kjgx.168668520.xyz">导航站</a>·
+  <a href="https://ip-go.com">IP检测</a>
+</footer>
+<script src="../assets/tools.js"></script>
+</body>
+</html>

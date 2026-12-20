@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://99688988.xyz/sitemap.xml

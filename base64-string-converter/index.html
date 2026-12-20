@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base64编码解码在线工具_免费中文UTF-8转换不用注册 | 科技共享工具箱</title>
+<meta name="description" content="免费在线 Base64 编码解码工具，支持中文和 UTF-8、URL 安全模式，手机电脑都能用，不用注册，内容只在浏览器本地处理不上传。">
+<link rel="canonical" href="https://99688988.xyz/base64-string-converter/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Base64编码解码在线工具 | 科技共享工具箱">
+<meta property="og:description" content="免费、不用注册，支持中文 UTF-8 和 URL 安全模式，本地处理不上传。">
+<meta property="og:url" content="https://99688988.xyz/base64-string-converter/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Base64编码解码在线工具","url":"https://99688988.xyz/base64-string-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"inLanguage":"zh-CN"}
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../">科技共享工具箱</a>
+  <nav class="main">
+    <a href="../">首页</a>
+    <a class="on" href="../base64-string-converter/">Base64编码解码</a>
+    <a href="../uuid-generator/">UUID生成</a>
+    <a href="../token-generator/">Token生成</a>
+    <a href="../hash-text/">哈希计算</a>
+    <a href="../url-encoder/">URL编码</a>
+    <a href="https://ip-go.com">IP检测</a>
+    <a href="https://kjgx.168668520.xyz">导航站</a>
+  </nav>
+</header>
+<main>
+  <h1>Base64 编码解码在线工具</h1>
+  <p class="sub">免费把文字转成 Base64，或把 Base64 还原成文字。支持中文和 UTF-8，手机电脑都能用，不用注册，输入内容只在你的浏览器里处理，不会上传。</p>
+  <ul class="badges"><li>✓ 永久免费</li><li>✓ 不用注册</li><li>✓ 支持中文</li><li>✓ 本地处理不上传</li><li>✓ 手机电脑都能用</li></ul>
+
+  <div class="grid">
+    <div class="card">
+      <h2>文字 → Base64 编码</h2>
+      <label><input type="checkbox" id="encUrl"> URL 安全模式（放进网址里用）</label>
+      <textarea id="encIn" placeholder="把要编码的文字粘贴到这里，中文也可以"></textarea>
+      <textarea id="encOut" class="mono" readonly placeholder="编码结果会出现在这里"></textarea>
+      <div class="row">
+        <button id="encCopy">复制结果</button>
+        <button class="ghost" id="exampleBtn">试个例子</button>
+        <span class="count" id="encCount"></span>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Base64 → 文字解码</h2>
+      <label><input type="checkbox" id="decUrl"> URL 安全模式（网址里复制来的）</label>
+      <textarea id="decIn" class="mono" placeholder="把 Base64 字符串粘贴到这里"></textarea>
+      <textarea id="decOut" readonly placeholder="解码结果会出现在这里"></textarea>
+      <div class="row">
+        <button id="decCopy">复制结果</button>
+        <button class="ghost" id="clearBtn">清空</button>
+        <span class="count" id="decCount"></span>
+      </div>
+      <div class="err" id="decErr"></div>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>怎么用？三步就好</h2>
+    <p>1. 左边粘贴文字，下方立刻出现 Base64 编码，点「复制结果」就能用。<br>
+    2. 右边粘贴 Base64 字符串，下方立刻还原成原文。<br>
+    3. 如果结果要放进网址链接里，勾上「URL 安全模式」再复制。</p>
+    <div class="warn"><b>先说清：Base64 不是加密。</b>它只是换一种写法，任何人都能解码还原，千万不要拿它藏密码和重要信息。真要保护内容，请用正经的加密工具。</div>
+  </section>
+
+  <section class="block">
+    <h2>什么是 Base64？</h2>
+    <p>Base64 是一种把任意内容转换成 64 个常见字符（大写字母、小写字母、数字，再加 + 和 /）的编码方式，常见于配置文件、订阅链接、图片数据和接口传参。之所以需要它，是因为很多场合只能传普通文本字符，二进制内容直接塞进去会出错，先转成 Base64 就安全了。编码后长度大约比原文多三分之一，结尾可能带一个或两个等号，那是正常补位，不是出错，复制时不要漏掉。</p>
+    <h3>为什么中文编码要看 UTF-8？</h3>
+    <p>中文不能直接变成 Base64，要先按 UTF-8 转成字节再编码。本工具默认按 UTF-8 处理，中文、标点、表情符号都能正确来回转换。有些老工具按其他编码处理中文，解出来就会乱码，遇到这种情况先确认对方用的是不是 UTF-8。</p>
+    <h3>URL 安全模式有什么不同？</h3>
+    <p>普通模式里的 + 和 / 放进网址容易被误解，URL 安全模式把它们换成 - 和 _，并去掉结尾等号，适合放进链接和 Token 里。解码时本工具会自动识别这两种写法，一般不用手动切换。</p>
+  </section>
+
+  <section class="block">
+    <h2>常见问题</h2>
+    <h3>解码出来是乱码怎么办？</h3>
+    <p>多半是原文不是按 UTF-8 编码的，或者字符串复制时少了字符。先检查有没有漏掉结尾的等号，再重新完整复制一次。</p>
+    <h3>我输入的内容会被上传吗？</h3>
+    <p>不会。编码解码全部在你自己的浏览器里完成，关掉页面内容就没了。</p>
+    <h3>能编码图片和文件吗？</h3>
+    <p>这个页面只处理文字。文件转 Base64 是另一类需求，后面会单独加工具，不要把文件内容硬粘贴到这里。</p>
+    <h3>手机上能用吗？</h3>
+    <p>能，页面自动适配手机，粘贴、复制都一样。</p>
+  </section>
+
+  <section class="block">
+    <h2>相关工具</h2>
+    <div class="tools">
+      <a href="../uuid-generator/">UUID生成<small>一键生成随机 UUID</small></a>
+      <a href="../token-generator/">Token生成<small>生成随机密钥字符串</small></a>
+      <a href="../hash-text/">哈希计算<small>SHA-256 等在线计算</small></a>
+      <a href="../url-encoder/">URL编码解码<small>网址参数转换</small></a>
+      <a href="https://ip-go.com">IP纯净度检测<small>查位置、住宅还是机房</small></a>
+      <a href="https://kjgx.168668520.xyz">科技共享导航<small>免费工具汇总</small></a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  科技共享工具箱 · 免费在线工具，手机电脑都能用<br>
+  <a href="https://www.youtube.com/@kejigongxiang">YouTube 科技共享</a>·
+  <a href="https://kjgx.168668520.xyz">导航站</a>·
+  <a href="https://ip-go.com">IP检测</a>
+</footer>
+<script src="../assets/tools.js"></script>
+</body>
+</html>

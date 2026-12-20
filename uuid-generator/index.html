@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UUID在线生成器_免费批量生成不用注册 | 科技共享工具箱</title>
+<meta name="description" content="免费在线 UUID 生成器，一键生成随机 UUID v4，可选 1/5/10/20 个批量生成和大写模式，不用注册，手机电脑都能用，本地生成不上传。">
+<link rel="canonical" href="https://99688988.xyz/uuid-generator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UUID在线生成器 | 科技共享工具箱">
+<meta property="og:description" content="免费批量生成随机 UUID，不用注册，本地生成不上传。">
+<meta property="og:url" content="https://99688988.xyz/uuid-generator/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"UUID在线生成器","url":"https://99688988.xyz/uuid-generator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"inLanguage":"zh-CN"}
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../">科技共享工具箱</a>
+  <nav class="main">
+    <a href="../">首页</a>
+    <a href="../base64-string-converter/">Base64编码解码</a>
+    <a class="on" href="../uuid-generator/">UUID生成</a>
+    <a href="../token-generator/">Token生成</a>
+    <a href="../hash-text/">哈希计算</a>
+    <a href="../url-encoder/">URL编码</a>
+    <a href="https://ip-go.com">IP检测</a>
+    <a href="https://kjgx.168668520.xyz">导航站</a>
+  </nav>
+</header>
+<main>
+  <h1>UUID 在线生成器</h1>
+  <p class="sub">免费生成随机 UUID，打开页面就有一个现成的。需要几个选几个，手机电脑都能用，不用注册，全部在浏览器本地生成，不会上传。</p>
+  <ul class="badges"><li>✓ 永久免费</li><li>✓ 不用注册</li><li>✓ 可批量生成</li><li>✓ 本地生成不上传</li><li>✓ 手机电脑都能用</li></ul>
+
+  <div class="card">
+    <h2>生成 UUID</h2>
+    <div class="opts">
+      <label>生成数量
+        <select id="uuidCount">
+          <option value="1" selected>1 个</option>
+          <option value="5">5 个</option>
+          <option value="10">10 个</option>
+          <option value="20">20 个</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="uuidUpper"> 大写字母</label>
+    </div>
+    <textarea id="uuidOut" class="mono" readonly placeholder="生成的 UUID 会出现在这里"></textarea>
+    <div class="row">
+      <button id="uuidCopy">复制全部</button>
+      <button class="ghost" id="uuidRegen">重新生成</button>
+      <span class="count" id="uuidInfo"></span>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>怎么用？三步就好</h2>
+    <p>1. 打开页面，框里已经生成好一个 UUID，点「复制全部」就能用。<br>
+    2. 需要多个就把数量改成 5、10 或 20，每行一个。<br>
+    3. 不满意点「重新生成」换一批；有些软件要求大写，勾上「大写字母」即可。</p>
+    <div class="warn"><b>注意：UUID 是标识，不是密码。</b>它适合给设备、配置、记录编个唯一号，但不要把 UUID 当登录密码或密钥用，随机密钥请用本站的 Token 生成工具。</div>
+  </section>
+
+  <section class="block">
+    <h2>什么是 UUID？</h2>
+    <p>UUID 是一串 36 个字符的唯一标识，样子像 xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx，中间有四段横线。它在软件里随处可见：给用户、设备、文件、配置项编唯一编号，填进节点配置、数据库、接口参数里。本工具生成的是最常见的随机版 UUID v4，每次生成都用浏览器自带的加密级随机数，撞号概率低到可以忽略。</p>
+    <h3>大写小写有区别吗？</h3>
+    <p>没有，同一个 UUID 大写小写是同一个值，区别只是看着顺眼不顺眼。绝大多数软件两种都认，个别老软件只认大写，所以这里给了开关。</p>
+    <h3>生成结果会被记录吗？</h3>
+    <p>不会。生成过程在你自己的浏览器里完成，服务器看不到你生成的 UUID，刷新页面就是新的一批。</p>
+  </section>
+
+  <section class="block">
+    <h2>常见问题</h2>
+    <h3>每次生成的 UUID 会重复吗？</h3>
+    <p>理论上可能，实际概率极低。UUID v4 有 122 位随机数，正常使用一辈子也撞不上。</p>
+    <h3>需要一次生成几百个怎么办？</h3>
+    <p>这里最多一次 20 个，点几次重新生成复制拼接就行。真要成千上万个，那是程序批量生成的活，不适合手动网页。</p>
+    <h3>UUID 里的横线能去掉吗？</h3>
+    <p>有些场合要求 32 位无横线版本，把横线删掉即可，值不变。本工具保留标准带横线格式，这是最通用的。</p>
+    <h3>手机上能用吗？</h3>
+    <p>能，生成和复制都一样，适合在手机上配软件时临时取一个。</p>
+  </section>
+
+  <section class="block">
+    <h2>相关工具</h2>
+    <div class="tools">
+      <a href="../base64-string-converter/">Base64编码解码<small>文字和 Base64 互转</small></a>
+      <a href="../token-generator/">Token生成<small>生成随机密钥字符串</small></a>
+      <a href="../hash-text/">哈希计算<small>SHA-256 等在线计算</small></a>
+      <a href="../url-encoder/">URL编码解码<small>网址参数转换</small></a>
+      <a href="https://ip-go.com">IP纯净度检测<small>查位置、住宅还是机房</small></a>
+      <a href="https://kjgx.168668520.xyz">科技共享导航<small>免费工具汇总</small></a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  科技共享工具箱 · 免费在线工具，手机电脑都能用<br>
+  <a href="https://www.youtube.com/@kejigongxiang">YouTube 科技共享</a>·
+  <a href="https://kjgx.168668520.xyz">导航站</a>·
+  <a href="https://ip-go.com">IP检测</a>
+</footer>
+<script src="../assets/tools.js"></script>
+</body>
+</html>
